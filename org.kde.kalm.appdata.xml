@@ -26,6 +26,7 @@
   <name xml:lang="it">Kalm</name>
   <name xml:lang="ka">Kalm</name>
   <name xml:lang="ko">Kalm</name>
+  <name xml:lang="lv">Kalm</name>
   <name xml:lang="nl">Kalm</name>
   <name xml:lang="pl">Kalm</name>
   <name xml:lang="pt-BR">Kalm</name>
@@ -58,6 +59,7 @@
   <summary xml:lang="it">Tecniche di respirazione</summary>
   <summary xml:lang="ka">სუნთქვის ტექნიკა</summary>
   <summary xml:lang="ko">호흡 테크닉</summary>
+  <summary xml:lang="lv">Elpošanas tehnikas</summary>
   <summary xml:lang="nl">Ademtechnieken</summary>
   <summary xml:lang="pl">Techniki oddychania</summary>
   <summary xml:lang="pt-BR">Técnicas de respiração</summary>
@@ -101,6 +103,7 @@
     <p xml:lang="it">Kalm può insegnarti varie tecniche di respirazione.</p>
     <p xml:lang="ka">Kalm სხვადასხვა სუნთქვის ტექნიკას გასწავლით.</p>
     <p xml:lang="ko">Kalm을 사용하여 호흡 테크닉을 훈련할 수 있습니다.</p>
+    <p xml:lang="lv">Kalm var iemācīt dažādas elpošanas tehnikas.</p>
     <p xml:lang="nl">Kalm kan u verschillende ademtechnieken leren.</p>
     <p xml:lang="pl">Kalm uczy różnych technik oddychania.</p>
     <p xml:lang="pt-BR">Kalm pode lhe ensinar diferentes técnicas de respiração.</p>
@@ -136,6 +139,7 @@
       <caption xml:lang="it">Generale</caption>
       <caption xml:lang="ka">ზოგადი</caption>
       <caption xml:lang="ko">일반</caption>
+      <caption xml:lang="lv">Vispārīgi</caption>
       <caption xml:lang="nl">Algemeen</caption>
       <caption xml:lang="pl">Ogólne</caption>
       <caption xml:lang="pt-BR">Geral</caption>
@@ -172,6 +176,7 @@
       <caption xml:lang="it">Informazioni</caption>
       <caption xml:lang="ka">ინფორმაცია</caption>
       <caption xml:lang="ko">정보</caption>
+      <caption xml:lang="lv">Informācija</caption>
       <caption xml:lang="nl">Informatie</caption>
       <caption xml:lang="pl">Dane</caption>
       <caption xml:lang="pt-BR">Informações</caption>
@@ -209,6 +214,7 @@
       <caption xml:lang="it">Menu</caption>
       <caption xml:lang="ka">მენიუ</caption>
       <caption xml:lang="ko">메뉴</caption>
+      <caption xml:lang="lv">Izvēlne</caption>
       <caption xml:lang="nl">Menu openen</caption>
       <caption xml:lang="pl">Menu</caption>
       <caption xml:lang="pt-BR">Menu</caption>
@@ -279,6 +285,7 @@
         <p xml:lang="is">Öndunartækni í boði:</p>
         <p xml:lang="it">Tecniche di respirazione supportate:</p>
         <p xml:lang="ka">მხარდაჭერილი სუნთქვის ტექნიკები:</p>
+        <p xml:lang="lv">Atbalstītās elpošanas tehnikas:</p>
         <p xml:lang="nl">Ondersteunde ademtechnieken:</p>
         <p xml:lang="pt-BR">Técnicas de respiração suportadas:</p>
         <p xml:lang="ru">Поддерживаемые техники дыхания:</p>
@@ -305,6 +312,7 @@
           <li xml:lang="is">4-7-8 öndun</li>
           <li xml:lang="it">Respirazione 4-7-8</li>
           <li xml:lang="ka">4-7-8 სუნთქვა</li>
+          <li xml:lang="lv">Elpošana 4-7-8</li>
           <li xml:lang="nl">4-7-8 ademen</li>
           <li xml:lang="pt-BR">Respiração 4-7-8</li>
           <li xml:lang="ru">Дыхание 4-7-8;</li>
@@ -330,6 +338,7 @@
           <li xml:lang="is">Samhæfð öndun</li>
           <li xml:lang="it">Respirazione combinata</li>
           <li xml:lang="ka">კოორდინირებული სუნთქვა</li>
+          <li xml:lang="lv">Koordinētā elpošana</li>
           <li xml:lang="nl">Gecoördineerd ademen</li>
           <li xml:lang="pt-BR">Respiração Coordenada</li>
           <li xml:lang="ru">Синхронизированное дыхание;</li>
@@ -355,6 +364,7 @@
           <li xml:lang="is">Kassaöndun</li>
           <li xml:lang="it">Respirazione in scatola</li>
           <li xml:lang="ka">ყუთში სუნთქვა</li>
+          <li xml:lang="lv">Kvadrātelpošana</li>
           <li xml:lang="nl">Doos ademhaling</li>
           <li xml:lang="pt-BR">Respiração em Caixa</li>
           <li xml:lang="ru">Дыхание по квадрату;</li>
@@ -380,6 +390,7 @@
           <li xml:lang="is">Kassaöndun (svefn)</li>
           <li xml:lang="it">Respirazione in scatola (dormi)</li>
           <li xml:lang="ka">ყუთში სუნთქვა (ძილი)</li>
+          <li xml:lang="lv">Kvadrātelpošana (miegam)</li>
           <li xml:lang="nl">Doos ademhaling (slapen)</li>
           <li xml:lang="pt-BR">Respiração em Caixa (dormir)</li>
           <li xml:lang="ru">Дыхание по квадрату (во сне);</li>
@@ -405,6 +416,7 @@
           <li xml:lang="is">Ómöndun (resonant)</li>
           <li xml:lang="it">Respiro coerente</li>
           <li xml:lang="ka">რეზონანსული სუნთქვა</li>
+          <li xml:lang="lv">Rezonanses elpošana</li>
           <li xml:lang="nl">Resonerend ademen</li>
           <li xml:lang="pt-BR">Respiração Ressonante</li>
           <li xml:lang="ru">Резонансное дыхание;</li>
@@ -430,6 +442,7 @@
           <li xml:lang="is">Nadi Shodhana</li>
           <li xml:lang="it">Nadi Shodhana</li>
           <li xml:lang="ka">ნადი შოდჰანა</li>
+          <li xml:lang="lv">Nadi šodhana</li>
           <li xml:lang="nl">Nadi Shodhana</li>
           <li xml:lang="pt-BR">Nadi Shodhana</li>
           <li xml:lang="ru">Нади-шодхана</li>
@@ -455,6 +468,7 @@
           <li xml:lang="is">Jógaöndun</li>
           <li xml:lang="it">Respirazione yogica</li>
           <li xml:lang="ka">იოგის სუნთქვა</li>
+          <li xml:lang="lv">Jogas elpošana</li>
           <li xml:lang="nl">Yoga ademen</li>
           <li xml:lang="pt-BR">Respiração Iogue</li>
           <li xml:lang="ru">Дыхательная йога</li>
