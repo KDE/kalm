@@ -1,0 +1,428 @@
+# Latvian translation for kalm.
+# This file is distributed under the same license as the kalm package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kalm\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-27 00:48+0000\n"
+"PO-Revision-Date: 2026-12-16 09:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: main.cpp:50
+#, kde-format
+msgid "Breathing techniques"
+msgstr "Elpošanas tehnikas"
+
+#: main.cpp:53
+#, kde-format
+msgid "Kalm"
+msgstr "Kalm"
+
+#: main.cpp:57
+#, kde-format
+msgid "© 2023 KDE Community"
+msgstr "© 2023 KDE kopiena"
+
+#: qml/478BreathingPage.qml:10
+#, kde-format
+msgctxt "@title"
+msgid "4-7-8 Breathing"
+msgstr "Elpošana 4-7-8"
+
+#: qml/478BreathingPage.qml:11
+#, kde-format
+msgid ""
+"4-7-8 Breathing puts the body into a deep relaxation state, e.g. to better "
+"fall asleep on a flight.                    <br>                    "
+"<ul>                    <li>Breathe in through your nose (4s).</"
+"li>                    <li>Hold (7s).</li>                    <li>Breathe "
+"out through your mouth making a whooshing sound (8s).</"
+"li>                    </ul>                    <br>                    "
+"Repeat at least 4 times."
+msgstr ""
+"Elpošana 4-7-8 ieved ķermeni dziļas relaksācijas stāvoklī, piemēram, lai "
+"lidojumā vieglāk iemigtu.                    <br>                    "
+"<ul>                    <li>Ieelpojiet caur degunu (4 s).</"
+"li>                    <li>Aizturiet elpu (7 s).</li>                    "
+"<li>Izelpojiet caur muti ar šalcošu skaņu (8 s).</li>                    </"
+"ul>                    <br>                    Atkārtojiet vismaz 4 reizes."
+
+#: qml/478BreathingPage.qml:39 qml/BoxBreathingPage.qml:40
+#: qml/BoxBreathingSleepPage.qml:40 qml/CoordinatedBreathingPage.qml:58
+#: qml/NadiShodhanaPage.qml:49 qml/ResonantBreathingPage.qml:39
+#, kde-format
+msgctxt "Breathing instruction, as in 'breathe in'"
+msgid "in"
+msgstr "ieelpa"
+
+#: qml/478BreathingPage.qml:50 qml/BoxBreathingPage.qml:51
+#: qml/BoxBreathingPage.qml:70 qml/BoxBreathingSleepPage.qml:51
+#: qml/BoxBreathingSleepPage.qml:70 qml/NadiShodhanaPage.qml:60
+#: qml/NadiShodhanaPage.qml:86
+#, kde-format
+msgctxt "Breathing instruction, as in 'hold your breath'"
+msgid "hold"
+msgstr "aizture"
+
+#: qml/478BreathingPage.qml:58 qml/BoxBreathingPage.qml:59
+#: qml/BoxBreathingSleepPage.qml:59 qml/NadiShodhanaPage.qml:74
+#: qml/ResonantBreathingPage.qml:50
+#, kde-format
+msgctxt "Breathing instruction, as in 'breathe out'"
+msgid "out"
+msgstr "izelpa"
+
+#: qml/BoxBreathingPage.qml:10
+#, kde-format
+msgctxt "@title"
+msgid "Box Breathing"
+msgstr "Kvadrātelpošana"
+
+#: qml/BoxBreathingPage.qml:11
+#, kde-format
+msgid ""
+"Box Breathing is used by the Navy SEALs to quickly and effectively reduce "
+"stress.                    <br>                    <ul>                    "
+"<li>Breathe in through your nose (4s).</li>                    <li>Hold (4s)."
+"</li>                    <li>Breathe out through your nose (4s).</"
+"li>                    <li>Hold (4s).</li>                    </"
+"ul>                    <br>                    Repeat for at least 5-10 "
+"minutes."
+msgstr ""
+"Kvadrātelpošanu lieto ASV Jūras kara flotes specvienība SEAL, lai ātri un "
+"efektīvi mazinātu stresu.                    <br>                    "
+"<ul>                    <li>Ieelpojiet caur degunu (4 s).</"
+"li>                    <li>Aizturiet elpu (4 s).</li>                    "
+"<li>Izelpojiet caur degunu (4 s).</li>                    <li>Aizturiet elpu "
+"(4 s).</li>                    </ul>                    "
+"<br>                    Atkārtojiet vismaz 5–10 minūtes."
+
+#: qml/BoxBreathingSleepPage.qml:10
+#, kde-format
+msgctxt "@title"
+msgid "Box Breathing (sleep)"
+msgstr "Kvadrātelpošana (miegam)"
+
+#: qml/BoxBreathingSleepPage.qml:11
+#, kde-format
+msgid ""
+"A Box Breathing variant with a longer breathe-out phase helps to relax "
+"before going to sleep.                    <br>                    "
+"<ul>                    <li>Breathe in through your nose (4s).</"
+"li>                    <li>Hold (4s).</li>                    <li>Breathe "
+"out through your nose (6s).</li>                    <li>Hold (2s).</"
+"li>                    </ul>                    <br>                    "
+"Repeat at least 6 times."
+msgstr ""
+"Kvadrātelpošanas variants ar garāku izelpas fāzi palīdz relaksēties pirms "
+"gulētiešanas.                    <br>                    "
+"<ul>                    <li>Ieelpojiet caur degunu (4 s).</"
+"li>                    <li>Aizturiet elpu (4 s).</li>                    "
+"<li>Izelpojiet caur degunu (6 s).</li>                    <li>Aizturiet elpu "
+"(2 s).</li>                    </ul>                    "
+"<br>                    Atkārtojiet vismaz 6 reizes."
+
+#: qml/BreathingPage.qml:40
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Information"
+msgstr "Informācija"
+
+#: qml/CoordinatedBreathingPage.qml:11
+#, kde-format
+msgctxt "@title"
+msgid "Coordinated Breathing"
+msgstr "Koordinētā elpošana"
+
+#: qml/CoordinatedBreathingPage.qml:12
+#, kde-format
+msgid ""
+"Coordinated Breathing improves the efficiency of your breathing by "
+"amplifying the movement of the diaphragm.                    It is often "
+"used in sports or singing.                    <br>                    "
+"<ul>                    <li>Sit upright with your chin in a 90° angle to "
+"your body.</li>                    <li>Breathe in gently through your nose.</"
+"li>                    <li>Breathe out while repeatedly, silently counting "
+"to 10.</li>                    <li>When finished breathing out, continue "
+"counting but whisper. Let your voice fade out until your lungs are "
+"completely empty.</li>                    </ul>                    "
+"<br>                    Repeat at least 10-30 times."
+msgstr ""
+"Koordinētā elpošana uzlabo elpošanas efektivitāti, pastiprinot diafragmas "
+"kustību.                    To bieži lieto sportā vai "
+"dziedāšanā.                    <br>                    "
+"<ul>                    <li>Sēdiet taisni, zodam veidojot 90° leņķi pret "
+"ķermeni.</li>                    <li>Maigi ieelpojiet caur degunu.</"
+"li>                    <li>Izelpojiet, atkārtoti klusībā skaitot līdz 10.</"
+"li>                    <li>Kad izelpa beigusies, turpiniet skaitīt čukstus. "
+"Ļaujiet balsij izdzist, līdz plaušas ir pilnīgi tukšas.</"
+"li>                    </ul>                    <br>                    "
+"Atkārtojiet vismaz 10–30 reizes."
+
+#: qml/KalmGlobalDrawer.qml:12
+#, kde-format
+msgid "4-7-8 Breathing"
+msgstr "Elpošana 4-7-8"
+
+#: qml/KalmGlobalDrawer.qml:21
+#, kde-format
+msgid "Coordinated Breathing"
+msgstr "Koordinētā elpošana"
+
+#: qml/KalmGlobalDrawer.qml:30
+#, kde-format
+msgid "Box Breathing"
+msgstr "Kvadrātelpošana"
+
+#: qml/KalmGlobalDrawer.qml:39
+#, kde-format
+msgid "Box Breathing (sleep)"
+msgstr "Kvadrātelpošana (miegam)"
+
+#: qml/KalmGlobalDrawer.qml:48
+#, kde-format
+msgid "Resonant Breathing"
+msgstr "Rezonanses elpošana"
+
+#: qml/KalmGlobalDrawer.qml:57
+#, kde-format
+msgid "Nadi Shodhana"
+msgstr "Nadi šodhana"
+
+#: qml/KalmGlobalDrawer.qml:66
+#, kde-format
+msgid "Yogic Breathing"
+msgstr "Jogas elpošana"
+
+#: qml/KalmGlobalDrawer.qml:75 qml/KalmGlobalDrawer.qml:78
+#: qml/SettingsPage.qml:11
+#, kde-format
+msgid "Settings"
+msgstr "Iestatījumi"
+
+#: qml/KalmGlobalDrawer.qml:81 qml/KalmGlobalDrawer.qml:84
+#, kde-format
+msgid "About"
+msgstr "Par"
+
+#: qml/NadiShodhanaPage.qml:10
+#, kde-format
+msgctxt "@title"
+msgid "Nadi Shodhana"
+msgstr "Nadi šodhana"
+
+#: qml/NadiShodhanaPage.qml:11
+#, kde-format
+msgid ""
+"Nadi Shodhana (Alternate Nostril Breathing) reduces blood pressure and helps "
+"to keep a calm mind.                    <br>                    "
+"<ul>                    <li>Place the thumb of your right hand on your right "
+"nostril, your index and middle finger between your eyebrows and ring finger "
+"on the left nostril.</li>                    <li>Close your right nostril "
+"with your thumb and breathe in through your left nostril.</"
+"li>                    <li>Close both nostrils with your thumb and ring "
+"finger. Hold.</li>                    <li>Lift your thumb and breath out "
+"through the right nostril.</li>                    <li>Close both nostrils "
+"with your thumb and ring finger. Hold.</li>                    <li>Lift your "
+"thumb and breath in through your right nostril.</li>                    "
+"<li>Close both nostrils with your thumb and ring finger. Hold.</"
+"li>                    <li>Close your right nostril with your thumb and "
+"breathe out through your left nostril.</li>                    </"
+"ul>                    <br>                    Repeat 5-10 times."
+msgstr ""
+"Nadi šodhana (pārmaiņus elpošana caur nāsīm) pazemina asinsspiedienu un "
+"palīdz saglabāt mierīgu prātu.                    <br>                    "
+"<ul>                    <li>Novietojiet labās rokas īkšķi uz labās nāss, "
+"rādītājpirkstu un vidējo pirkstu starp uzacīm, bet zeltnesi uz kreisās nāss."
+"</li>                    <li>Aizveriet labo nāsi ar īkšķi un ieelpojiet caur "
+"kreiso nāsi.</li>                    <li>Aizveriet abas nāsis ar īkšķi un "
+"zeltnesi. Aizturiet elpu.</li>                    <li>Paceliet īkšķi un "
+"izelpojiet caur labo nāsi.</li>                    <li>Aizveriet abas nāsis "
+"ar īkšķi un zeltnesi. Aizturiet elpu.</li>                    <li>Paceliet "
+"īkšķi un ieelpojiet caur labo nāsi.</li>                    <li>Aizveriet "
+"abas nāsis ar īkšķi un zeltnesi. Aizturiet elpu.</li>                    "
+"<li>Aizveriet labo nāsi ar īkšķi un izelpojiet caur kreiso nāsi.</"
+"li>                    </ul>                    <br>                    "
+"Atkārtojiet 5–10 reizes."
+
+#: qml/ResonantBreathingPage.qml:10
+#, kde-format
+msgctxt "@title"
+msgid "Resonant Breathing"
+msgstr "Rezonanses elpošana"
+
+#: qml/ResonantBreathingPage.qml:11
+#, kde-format
+msgid ""
+"Resonant Breathing relaxes the body by coupling heart rate, blood pressure "
+"and respiration.                    <br>                    "
+"<ul>                    <li>Sit upright and relaxed.</li>                    "
+"<li>Breathe in (5.5s). Expand your belly as the air fills your lungs.</"
+"li>                    <li>Breathe out (5.5s). Contract your belly as your "
+"lungs are emptied.</li>                    </ul>                    "
+"<br>                    Repeat at least 10 times."
+msgstr ""
+"Rezonanses elpošana relaksē ķermeni, saskaņojot sirdsdarbības ātrumu, "
+"asinsspiedienu un elpošanu.                    <br>                    "
+"<ul>                    <li>Sēdiet taisni un relaksēti.</"
+"li>                    <li>Ieelpojiet (5,5 s). Kad gaiss piepilda plaušas, "
+"izpletiet vēderu.</li>                    <li>Izelpojiet (5,5 s). Kad "
+"plaušas iztukšojas, savelciet vēderu.</li>                    </"
+"ul>                    <br>                    Atkārtojiet vismaz 10 reizes."
+
+#: qml/SettingsPage.qml:14
+#, kde-format
+msgctxt "@title:group"
+msgid "General"
+msgstr "Vispārīgi"
+
+#: qml/SettingsPage.qml:19
+#, kde-format
+msgctxt "@option:check"
+msgid "Show info button"
+msgstr "Rādīt informācijas pogu"
+
+#: qml/SettingsPage.qml:29
+#, kde-format
+msgctxt "@title:group"
+msgid "Coordinated Breathing"
+msgstr "Koordinētā elpošana"
+
+#: qml/SettingsPage.qml:34
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Breathe out duration:"
+msgstr "Izelpas ilgums:"
+
+#: qml/SettingsPage.qml:44
+#, kde-format
+msgctxt "Number in seconds"
+msgid "%1s"
+msgstr "%1 s"
+
+#: qml/YogicBreathingPage.qml:10
+#, kde-format
+msgctxt "@title"
+msgid "Yogic Breathing"
+msgstr "Jogas elpošana"
+
+#: qml/YogicBreathingPage.qml:11
+#, kde-format
+msgid ""
+"Yogic Breathing is a standard pranayama technique to revitalize the "
+"body.                    <br>                    <ul>                    "
+"<li>Place a hand on your navel. Breathe into your belly and feel the "
+"expansion.</li>                    <li>Move your hand up above your lower "
+"ribs. Breathe into your mid-torso and feel the expansion.</"
+"li>                    <li>Move your hand up to your upper chest. Breathe in "
+"and feel your collarbones lift slightly.</li>                    <li>Breathe "
+"out. Feel your collarbones sink.</li>                    <li>Move your hand "
+"down to your lower ribs. Breathe out and feel your mid-torso retreat.</"
+"li>                    <li>Move your hand down to your navel. Breathe out "
+"and feel your belly retreat.</li>                    </"
+"ul>                    <br>                    Repeat up to 15 "
+"minutes.                    <br>                    <br>                    "
+"The steps should form a single, fluent breath.                    "
+"<br>                    At the beginning, it might be helpful to practice "
+"the three stages (belly, mid-torso, upper chest) "
+"individually                    (i.e. breathe only into your belly, then "
+"breathe out again etc.)."
+msgstr ""
+"Jogas elpošana ir standarta pranajamas tehnika ķermeņa "
+"atdzīvināšanai.                    <br>                    "
+"<ul>                    <li>Novietojiet roku uz nabas. Ieelpojiet vēderā un "
+"sajūtiet, kā tas izplešas.</li>                    <li>Pārvietojiet roku "
+"augstāk, virs apakšējām ribām. Ieelpojiet rumpja vidusdaļā un sajūtiet, kā "
+"tā izplešas.</li>                    <li>Pārvietojiet roku augšup uz "
+"krūškurvja augšdaļu. Ieelpojiet un sajūtiet, kā atslēgas kauli nedaudz "
+"paceļas.</li>                    <li>Izelpojiet. Sajūtiet, kā atslēgas kauli "
+"nolaižas.</li>                    <li>Pārvietojiet roku lejup uz apakšējām "
+"ribām. Izelpojiet un sajūtiet, kā rumpja vidusdaļa saplok.</"
+"li>                    <li>Pārvietojiet roku lejup uz nabu. Izelpojiet un "
+"sajūtiet, kā vēders saplok.</li>                    </ul>                    "
+"<br>                    Atkārtojiet līdz 15 minūtēm.                    "
+"<br>                    <br>                    Soļiem jāveido viena, "
+"plūstoša elpa.                    <br>                    Sākumā var noderēt "
+"trīs posmus (vēders, rumpja vidusdaļa, krūškurvja augšdaļa) vingrināt "
+"atsevišķi                    (t. i., ieelpot tikai vēderā, tad atkal izelpot "
+"utt.)."
+
+#: qml/YogicBreathingPage.qml:48
+#, kde-format
+msgctxt "Breathing instruction, as in 'breathe in'"
+msgid ""
+"in\n"
+"(belly)"
+msgstr ""
+"ieelpa\n"
+"(vēders)"
+
+#: qml/YogicBreathingPage.qml:59
+#, kde-format
+msgctxt "Breathing instruction, as in 'breathe in'"
+msgid ""
+"in\n"
+"(mid-torso)"
+msgstr ""
+"ieelpa\n"
+"(rumpja vidus)"
+
+#: qml/YogicBreathingPage.qml:70
+#, kde-format
+msgctxt "Breathing instruction, as in 'breathe in'"
+msgid ""
+"in\n"
+"(upper chest)"
+msgstr ""
+"ieelpa\n"
+"(krūšu augša)"
+
+#: qml/YogicBreathingPage.qml:85
+#, kde-format
+msgctxt "Breathing instruction, as in 'breathe out'"
+msgid ""
+"out\n"
+"(upper chest)"
+msgstr ""
+"izelpa\n"
+"(krūšu augša)"
+
+#: qml/YogicBreathingPage.qml:96
+#, kde-format
+msgctxt "Breathing instruction, as in 'breathe out'"
+msgid ""
+"out\n"
+"(mid-torso)"
+msgstr ""
+"izelpa\n"
+"(rumpja vidus)"
+
+#: qml/YogicBreathingPage.qml:107
+#, kde-format
+msgctxt "Breathing instruction, as in 'breathe out'"
+msgid ""
+"out\n"
+"(belly)"
+msgstr ""
+"izelpa\n"
+"(vēders)"
