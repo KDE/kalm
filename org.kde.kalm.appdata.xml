@@ -36,6 +36,7 @@
   <name xml:lang="sv">Kalm</name>
   <name xml:lang="tr">Kalm</name>
   <name xml:lang="uk">Kalm</name>
+  <name xml:lang="uz">Kalm</name>
   <name xml:lang="zh-TW">Kalm</name>
   <summary>Breathing techniques</summary>
   <summary xml:lang="ar">تقنيات التنفس</summary>
@@ -68,6 +69,7 @@
   <summary xml:lang="tr">Solunum Teknikleri</summary>
   <summary xml:lang="ug">نەپەسلىنىش تېخنىكىسى</summary>
   <summary xml:lang="uk">Методики дихання</summary>
+  <summary xml:lang="uz">Nafas oliş usullari</summary>
   <summary xml:lang="zh-TW">呼吸技巧</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-2.0-or-later</project_license>
@@ -109,6 +111,7 @@
     <p xml:lang="sv">Kalm kan lära dig olika andningstekniker.</p>
     <p xml:lang="tr">Kalm, size değişik solunum tekniklerini öğretebilir.</p>
     <p xml:lang="uk">Kalm може навчити вас різним методикам дихання.</p>
+    <p xml:lang="uz">Kalm sizga turli nafas oliş usullarini örgatişi mumkin.</p>
     <p xml:lang="zh-TW">Kalm 可以教您不同的呼吸技巧。</p>
   </description>
   <screenshots>
@@ -144,6 +147,7 @@
       <caption xml:lang="tr">Genel</caption>
       <caption xml:lang="ug">ئادەتتىكى</caption>
       <caption xml:lang="uk">Загальне</caption>
+      <caption xml:lang="uz">Umumiy</caption>
       <caption xml:lang="zh-TW">一般</caption>
       <image>https://cdn.kde.org/screenshots/kalm/general.png</image>
     </screenshot>
@@ -179,6 +183,7 @@
       <caption xml:lang="tr">Bilgi</caption>
       <caption xml:lang="ug">ئۇچۇر</caption>
       <caption xml:lang="uk">Відомості</caption>
+      <caption xml:lang="uz">Maʼlumot</caption>
       <caption xml:lang="zh-TW">資訊</caption>
       <image>https://cdn.kde.org/screenshots/kalm/info.png</image>
     </screenshot>
@@ -215,6 +220,7 @@
       <caption xml:lang="tr">Menü</caption>
       <caption xml:lang="ug">تىزىملىك</caption>
       <caption xml:lang="uk">Меню</caption>
+      <caption xml:lang="uz">Menyu</caption>
       <caption xml:lang="zh-TW">選單</caption>
       <image>https://cdn.kde.org/screenshots/kalm/menu.png</image>
     </screenshot>
@@ -281,6 +287,7 @@
         <p xml:lang="sv">Andningstekniker som stöds:</p>
         <p xml:lang="tr">Desteklenen solunum teknikleri:</p>
         <p xml:lang="uk">Підтримувані методики дихання:</p>
+        <p xml:lang="uz">Qöllab-quvvatlanadigan nafas oliş usullari:</p>
         <p xml:lang="zh-CN">支持的呼吸技巧：</p>
         <p xml:lang="zh-TW">支援的呼吸技巧：</p>
         <ul>
@@ -306,6 +313,7 @@
           <li xml:lang="sv">4-7-8 andning</li>
           <li xml:lang="tr">4-7-8 Solunumu</li>
           <li xml:lang="uk">Дихання 4-7-8</li>
+          <li xml:lang="uz">4-7-8 nafas oliş</li>
           <li xml:lang="zh-CN">4-7-8 呼吸</li>
           <li xml:lang="zh-TW">4-7-8 呼吸法</li>
           <li>Coordinated Breathing</li>
@@ -330,6 +338,7 @@
           <li xml:lang="sv">Koordinerad andning</li>
           <li xml:lang="tr">Koordine Solunum</li>
           <li xml:lang="uk">Координоване дихання</li>
+          <li xml:lang="uz">Muvofiqlaştirilgan nafas oliş</li>
           <li xml:lang="zh-CN">协调呼吸</li>
           <li xml:lang="zh-TW">合作呼吸法</li>
           <li>Box Breathing</li>
@@ -354,6 +363,7 @@
           <li xml:lang="sv">Lådandning</li>
           <li xml:lang="tr">Kutu Solunumu</li>
           <li xml:lang="uk">Квадратне дихання</li>
+          <li xml:lang="uz">Quti nafas oliş</li>
           <li xml:lang="zh-CN">盒式呼吸</li>
           <li xml:lang="zh-TW">盒式呼吸法</li>
           <li>Box Breathing (sleep)</li>
@@ -378,6 +388,7 @@
           <li xml:lang="sv">Lådandning (sömn)</li>
           <li xml:lang="tr">Kutu Solunumu (Uyku)</li>
           <li xml:lang="uk">Квадратне дихання (сон)</li>
+          <li xml:lang="uz">Quti nafas oliş (uyqu)</li>
           <li xml:lang="zh-CN">盒式呼吸 (睡眠) </li>
           <li xml:lang="zh-TW">盒式呼吸法（睡眠）</li>
           <li>Resonant Breathing</li>
@@ -402,6 +413,7 @@
           <li xml:lang="sv">Resonant andning</li>
           <li xml:lang="tr">Rezonans Solunum</li>
           <li xml:lang="uk">Резонансне дихання</li>
+          <li xml:lang="uz">Rezonansli nafas oliş</li>
           <li xml:lang="zh-CN">共鸣呼吸</li>
           <li xml:lang="zh-TW">共振呼吸法</li>
           <li>Nadi Shodhana</li>
@@ -426,6 +438,7 @@
           <li xml:lang="sv">Nadi Shodhana</li>
           <li xml:lang="tr">Nadi Shodhana</li>
           <li xml:lang="uk">Наді Шодхана</li>
+          <li xml:lang="uz">Nadi Shodhana</li>
           <li xml:lang="zh-CN">Nadi Shodhana</li>
           <li xml:lang="zh-TW">鼻孔交替呼吸法 (Nadi Shodhana)</li>
           <li>Yogic Breathing</li>
@@ -450,6 +463,7 @@
           <li xml:lang="sv">Yoga-andning</li>
           <li xml:lang="tr">Yoga Solunumu</li>
           <li xml:lang="uk">Йогічне дихання</li>
+          <li xml:lang="uz">Yoga nafasi</li>
           <li xml:lang="zh-CN">Yogic 呼吸</li>
           <li xml:lang="zh-TW">瑜伽呼吸法</li>
         </ul>
