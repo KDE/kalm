@@ -90,6 +90,18 @@ endif()
 
 add_subdirectory(autotests)
 add_subdirectory(src)
+# Android helper library
+if(ANDROID)
+    add_library(kalm_android_settings SHARED
+        src/android/AndroidSettings.h
+        src/android/AndroidSettings.cpp
+        src/android/AndroidHelperRegistration.cpp
+        src/android/AndroidHelperRegistration.h
+    )
+    target_link_libraries(kalm_android_settings PRIVATE Qt6::AndroidExtras)
+    target_include_directories(kalm_android_settings PRIVATE src/android)
+    target_link_libraries(kalm PRIVATE kalm_android_settings)
+endif()
 
 ki18n_install(po)
 

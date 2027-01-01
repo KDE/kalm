@@ -78,7 +78,15 @@ int main(int argc, char *argv[])
 
     QObject::connect(&app, &QCoreApplication::aboutToQuit, KalmSettings::self(), &KalmSettings::save);
 
+#include "android/AndroidHelperRegistration.h"
+
+    // ...
+
     engine.load(QUrl(QStringLiteral("qrc:/qml/main.qml")));
+
+#ifdef Q_OS_ANDROID
+    registerAndroidSettings();
+#endif
 
     if (engine.rootObjects().isEmpty()) {
         return -1;
