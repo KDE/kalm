@@ -1,3 +1,6 @@
+// SPDX-FileCopyrightText: 2027 Plata Hill <plata.hill@kdemail.net>
+// SPDX-License-Identifier: LGPL-2.1-or-later
+
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import Kalm.Android 1.0
