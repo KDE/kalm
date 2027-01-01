@@ -3,12 +3,23 @@
   - SPDX-License-Identifier: BSD-2-Clause
   - SPDX-FileCopyrightText: 2024 Plata Hill <plata.hill@kdemail.net>
  -->
-<manifest android:installLocation="auto" android:versionCode="1588098483" android:versionName="0.0.1" package="org.kde.kalm" xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+          android:installLocation="auto"
+          android:versionCode="1588098483"
+          android:versionName="0.0.1"
+          package="org.kde.kalm">
+
     <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="true"/>
+
     <!-- %%INSERT_PERMISSIONS -->
-    <!--%%INSERT_FEATURES-->
+    <!-- %%INSERT_FEATURES -->
     <application android:icon="@drawable/kalm" android:label="Kalm" android:name="org.qtproject.qt.android.bindings.QtApplication">
-        <activity android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation" android:exported="true" android:label="Kalm" android:launchMode="singleTop" android:name=".KalmApplication" android:windowSoftInputMode="adjustResize">
+        <activity android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation"
+                  android:exported="true"
+                  android:label="Kalm"
+                  android:launchMode="singleTop"
+                  android:name=".KalmApplication"
+                  android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
