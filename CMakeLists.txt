@@ -90,11 +90,6 @@ endif()
 
 add_subdirectory(autotests)
 add_subdirectory(src)
-# Android helper (FLAG_KEEP_SCREEN_ON via custom QtActivity in android/src/)
-# No C++ library needed — screen-on is managed in KalmApplication.java
-if(ANDROID)
-    # Java sources are compiled automatically by Qt's CMake integration
-endif()
 
 ki18n_install(po)
 
