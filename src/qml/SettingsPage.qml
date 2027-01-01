@@ -74,9 +74,8 @@ FormCard.FormCardPage {
         FormCard.FormButtonDelegate {
             text: i18nc("@action", "Apply")
             onClicked: {
-                let android = Qt.createQmlObject('import Kalm.Android 1.0; AndroidSettings {}', root, 'AndroidInstance');
-                android.setScreenDimTimeout(dimSpin.value);
-                android.setScreenLockTimeout(lockSpin.value);
+                androidSettings.setScreenDimTimeout(dimSpin.value);
+                androidSettings.setScreenLockTimeout(lockSpin.value);
             }
         }
     }
