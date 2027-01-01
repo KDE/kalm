@@ -90,17 +90,10 @@ endif()
 
 add_subdirectory(autotests)
 add_subdirectory(src)
-# Android helper library
+# Android helper (FLAG_KEEP_SCREEN_ON via custom QtActivity in android/src/)
+# No C++ library needed — screen-on is managed in KalmApplication.java
 if(ANDROID)
-    add_library(kalm_android_settings SHARED
-        src/android/AndroidSettings.h
-        src/android/AndroidSettings.cpp
-        src/android/AndroidHelperRegistration.cpp
-        src/android/AndroidHelperRegistration.h
-    )
-    target_link_libraries(kalm_android_settings PRIVATE Qt6::Core Qt6::Gui)
-    target_include_directories(kalm_android_settings PRIVATE src/android)
-    target_link_libraries(kalm PRIVATE kalm_android_settings)
+    # Java sources are compiled automatically by Qt's CMake integration
 endif()
 
 ki18n_install(po)

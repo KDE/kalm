@@ -44,39 +44,4 @@ FormCard.FormCardPage {
             valueFromText: (text, locale) => text.substring(0, text.length - 1)
         }
     }
-
-    FormCard.FormHeader {
-        title: i18nc("@title:group", "Android screen & lock timeout")
-        visible: Qt.platform.os === "android"
-    }
-
-    FormCard.FormCard {
-        visible: Qt.platform.os === "android"
-
-        FormCard.FormSpinBoxDelegate {
-            id: dimSpin
-            label: i18nc("@label:spinbox", "Screen dim timeout (ms)")
-            from: 1000
-            to: 600000
-            stepSize: 1000
-            value: 30000
-        }
-
-        FormCard.FormSpinBoxDelegate {
-            id: lockSpin
-            label: i18nc("@label:spinbox", "Lock screen timeout (ms)")
-            from: 1000
-            to: 600000
-            stepSize: 1000
-            value: 30000
-        }
-
-        FormCard.FormButtonDelegate {
-            text: i18nc("@action", "Apply")
-            onClicked: {
-                androidSettings.setScreenDimTimeout(dimSpin.value);
-                androidSettings.setScreenLockTimeout(lockSpin.value);
-            }
-        }
-    }
 }
