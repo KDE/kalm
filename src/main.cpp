@@ -80,8 +80,6 @@ int main(int argc, char *argv[])
 
 #include "android/AndroidHelperRegistration.h"
 
-    // ...
-
     engine.load(QUrl(QStringLiteral("qrc:/qml/main.qml")));
 
 #ifdef Q_OS_ANDROID

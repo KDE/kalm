@@ -98,7 +98,7 @@ if(ANDROID)
         src/android/AndroidHelperRegistration.cpp
         src/android/AndroidHelperRegistration.h
     )
-    target_link_libraries(kalm_android_settings PRIVATE Qt6::AndroidExtras)
+    target_link_libraries(kalm_android_settings PRIVATE Qt6::Core Qt6::Gui)
     target_include_directories(kalm_android_settings PRIVATE src/android)
     target_link_libraries(kalm PRIVATE kalm_android_settings)
 endif()

@@ -4,7 +4,7 @@
 #pragma once
 #include <QObject>
 #if defined(Q_OS_ANDROID)
-#include <QtAndroidExtras/QtAndroid>
+#include <QJniObject>
 #endif
 
 class AndroidSettings : public QObject

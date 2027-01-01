@@ -4,8 +4,13 @@
 #include "AndroidHelperRegistration.h"
 
 #if defined(Q_OS_ANDROID)
+#include <QJniObject>
+#include <QQmlEngine>
+#endif
+
 void registerAndroidSettings()
 {
+#if defined(Q_OS_ANDROID)
     qmlRegisterType<AndroidSettings>("Kalm.Android", 1, 0, "AndroidSettings");
-}
 #endif
+}
