@@ -39,7 +39,6 @@ FormCard.FormCardPage {
                 KalmSettings.breatheOutDuration = value;
                 KalmSettings.save();
             }
-
             
             textFromValue: (value, locale) => {
                 return i18nc("Number in seconds", "%1s", value);
