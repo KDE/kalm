@@ -40,8 +40,14 @@ FormCard.FormCardPage {
                 KalmSettings.save();
             }
 
-            textFromValue: (value, locale) => i18nc("Number in seconds", "%1s", value)
-            valueFromText: (text, locale) => text.substring(0, text.length - 1)
+            
+            textFromValue: (value, locale) => {
+                return i18nc("Number in seconds", "%1s", value);
+            }
+
+            valueFromText: (text, locale) => {
+                return text.substring(0, text.length - 1);
+            }
         }
     }
 }
